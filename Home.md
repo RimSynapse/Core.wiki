@@ -1,5 +1,11 @@
 ﻿# RimSynapse - Core
 
+## Table of Contents
+- [Core API Breakdown](Core_API_Breakdown)
+- [Core LLM Request Queue](Core_LLM_Request_Queue)
+
+## About RimSynapse - Core
+
 
 # RimSynapse - Core
 **The foundational LM Studio and Ollama Connector for RimWorld.**
@@ -51,8 +57,4 @@ RimSynapse is an open-source framework designed to be easily hooked into by othe
 If you enjoy this framework and want to support the development of genuine AI-driven gameplay, consider buying me a coffee!
 [â˜• Buy me a coffee](https://buymeacoffee.com/archdukejim)
     
-
-## Table of Contents
-- [Core API Breakdown](Core_API_Breakdown)
-- [Core LLM Request Queue](Core_LLM_Request_Queue)
 
