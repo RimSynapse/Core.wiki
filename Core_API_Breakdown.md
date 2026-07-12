@@ -16,7 +16,7 @@ All communication with LM Studio/Ollama runs through `SynapseClient`. Requests a
 - **`ChatAsync(SynapseModHandle mod, List<ChatMessage> messages, ChatOptions options, Action<ChatResult> callback)`**
   The standard pipeline for sending OpenAI-formatted messages to the LLM. 
 - **`PromptAsync(SynapseModHandle mod, string systemPrompt, string userMessage, Action<ChatResult> callback, ChatOptions options = null)`**
-  A convenience wrapper for simple queries.
+  A convenience wrapper for simple queries. `ChatOptions` can include `requestName` and `targetName` to populate the Queue Monitor.
 - **`ChatFromJsonAsync`** / **`ChatFromXmlAsync`**
   Convenience wrappers that automatically parse JSON or XML into message structures.
 
@@ -41,8 +41,8 @@ Mods can leverage the Core's dynamic context engine to inject colony state into 
 - **`ResolvePrompt(string eventType, string modId)`**
   Reads from `SynapsePromptDef` XMLs to resolve event-specific system prompts.
 
-## 5. Event Tracking (`SynapseCoreWorldComponent.cs`)
-Core maintains a rolling, serializable backlog of major colony events.
+## 5. Event Tracking & Storytelling (`SynapseCoreWorldComponent.cs`)
+Core maintains a rolling, serializable backlog of major colony events and natively intercepts standard storytelling events, raids, and quests for LLM processing (replacing the deprecated `RimSynapse-StoryTeller` module).
 
 - **`EnqueuePastEvent(PastEvent pastEvent)`**
   Pushes a new event to the backlog. Core automatically snapshots the colony's wealth, nutrition, and every colonist's mood/health at the exact tick the event occurred.
