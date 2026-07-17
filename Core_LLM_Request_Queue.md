@@ -8,7 +8,7 @@ RimWorld is a single-threaded game. To prevent LLM API calls from freezing the g
 - **Parallel Dispatch**: The queue dispatches LLM HTTP requests asynchronously to the ThreadPool. 
 - **User-Defined Scaling**: Users can configure the `Max Concurrent Requests` in the mod settings, allowing powerful local models (via LM Studio or Ollama) or remote APIs to process multiple LLM tasks simultaneously without bottlenecking.
 
-## Priority Tiering & Dynamic Scoring
+## Priority Tiering and Dynamic Scoring
 The queue uses a strict Priority system to ensure critical gameplay elements are generated before background flavor text:
 1. **Tier 1 (Highest)**: Real-time interactions, chat responses.
 2. **Tier 2**: Important immediate events.
@@ -22,3 +22,7 @@ To prevent queue starvation (where a massive influx of low-priority tasks preven
 **Token Penalty**: To favor efficient tasks during opportunistic scheduling, RimSynapse tracks the Exponential Moving Average (EMA) of token usage per `requestName`. The Opportunistic Task Manager divides the raw opportunistic weight by a Token Penalty `(EMA / 100)`. Thus, heavy generation tasks (like stories) run less frequently than cheap tasks (like profile evaluations) during idle time.
 
 This ensures that a very old, very short background task can eventually out-prioritize a newer, massive request, keeping the AI workflow smooth and responsive.
+
+
+---
+*Synced from codebase commit: [ae44124](https://github.com/RimSynapse/Core/commit/ae441242fc39563e34993e264f5d21939fdf50f8)*
