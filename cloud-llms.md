@@ -104,7 +104,3 @@ ElevenLabs provides the gold standard in AI speech synthesis for immersive rolep
 ![ElevenLabs API Permissions](file:///d:/github/RimSynapse-Wiki/RimSynapse-Core/images/elevenlabs_apikey_permissions.png)
 7. Click the eye icon next to your new API key to reveal it, then copy it.
 8. Paste this key into the **ElevenLabs Key** field in the RimSynapse Provider Settings window.
-
-
----
-*Synced from codebase commit: [ae44124](https://github.com/RimSynapse/Core/commit/ae441242fc39563e34993e264f5d21939fdf50f8)*

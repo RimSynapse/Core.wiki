@@ -61,7 +61,3 @@ You can test Voicebox synthesis in-game via the **RimSynapse Test Bench**:
 2.  Select **Voicebox** as your **Target Provider**.
 3.  Click **Select Voice** to open a dropdown of all active voice profiles fetched dynamically from your local Voicebox instance.
 4.  Type your desired text and click **Generate and Play Audio**. Core will send the request, download the generated WAV file, extract the raw PCM data using our native subchunk parser, and play it directly in-game.
-
-
----
-*Synced from codebase commit: [ae44124](https://github.com/RimSynapse/Core/commit/ae441242fc39563e34993e264f5d21939fdf50f8)*

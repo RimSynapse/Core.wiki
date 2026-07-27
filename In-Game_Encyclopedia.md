@@ -39,7 +39,3 @@ If you are developing a companion mod for RimSynapse and want to ship local guid
 1. Create a folder named `Wiki` at the root of your mod's directory (sibling to `About`, `Defs`, and `Assemblies`).
 2. Save your documentation pages as Markdown files (`.md` extension) inside that folder.
 3. The game will automatically detect, parse, and register them on startup. They will show up grouped under your mod's name in both the local Encyclopedia window and the tutor search index.
-
-
----
-*Synced from codebase commit: [ae44124](https://github.com/RimSynapse/Core/commit/ae441242fc39563e34993e264f5d21939fdf50f8)*

@@ -22,7 +22,3 @@ To prevent queue starvation (where a massive influx of low-priority tasks preven
 **Token Penalty**: To favor efficient tasks during opportunistic scheduling, RimSynapse tracks the Exponential Moving Average (EMA) of token usage per `requestName`. The Opportunistic Task Manager divides the raw opportunistic weight by a Token Penalty `(EMA / 100)`. Thus, heavy generation tasks (like stories) run less frequently than cheap tasks (like profile evaluations) during idle time.
 
 This ensures that a very old, very short background task can eventually out-prioritize a newer, massive request, keeping the AI workflow smooth and responsive.
-
-
----
-*Synced from codebase commit: [ae44124](https://github.com/RimSynapse/Core/commit/ae441242fc39563e34993e264f5d21939fdf50f8)*
